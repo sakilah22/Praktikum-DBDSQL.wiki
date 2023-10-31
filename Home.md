@@ -21,7 +21,8 @@ SELECT student.name AS student_name, department.dept_name AS department_name
 FROM student
 JOIN department ON student.dept_name = department.dept_name;
 ```
-![alt text](https://github.com/sakilah22/DBDSQL-DML-PRAK3/blob/main/TABLE%20FAKULTAS.png)
+![1  Praktikum 8](https://github.com/sakilah22/Praktikum-DBDSQL/assets/119830261/d78c259b-9bcb-4dd8-b3bc-4e5d9944c701)
+)
 
 ### 2. Menampilkan semua nama student beserta nama department yang memiliki total SKS (total credit) lebih dari 100.
 ```
@@ -30,7 +31,8 @@ FROM student
 JOIN department ON student.dept_name = department.dept_name
 WHERE student.tot_cred > 100;
 ```
-![alt text](https://github.com/sakilah22/DBDSQL-DML-PRAK3/blob/main/TABLE%20FAKULTAS.png)
+![2  Praktikum 8](https://github.com/sakilah22/Praktikum-DBDSQL/assets/119830261/c3b86c44-0a38-4af1-97aa-f0213b94b316)
+
 
 ### 3. Menampilkan nama student dan nama instructor yang bekerja pada department yang sama
 ```
@@ -38,8 +40,7 @@ SELECT student.name AS student_name, instructor.name AS instructor_name, student
 FROM student
 JOIN instructor ON student.dept_name = instructor.dept_name;
 ```
-![alt text](https://github.com/sakilah22/DBDSQL-DML-PRAK3/blob/main/TABLE%20FAKULTAS.png)
+![3  Praktikum 8](https://github.com/sakilah22/Praktikum-DBDSQL/assets/119830261/80090b39-f28f-4c2c-a4a5-15aad5f0b2da)
 
-```
 
 
