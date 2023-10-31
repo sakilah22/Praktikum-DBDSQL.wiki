@@ -13,5 +13,5 @@ Silakan download dan jalankan, kemudian lakukan perintah soal berikut :
 3. Tampilkan nama student dan nama instructor yang bekerja pada department yang
 sama
 
-
+## Langkah-Langkah
 
