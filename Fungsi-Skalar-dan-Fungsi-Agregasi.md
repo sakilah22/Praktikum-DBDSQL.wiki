@@ -1,3 +1,5 @@
+# Fungsi Skalar dan Fungsi Agregasi
+Irba Sakilah - 225150600111007
 ### 1. CONCAT
 ```
 select concat(ID,' ',name,' ',dept_name,' ', tot_cred ) as student_profil
